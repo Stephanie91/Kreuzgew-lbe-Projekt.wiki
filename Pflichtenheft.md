@@ -1,4 +1,5 @@
 Zur Umsetzung der Anforderung, die Oberfläche eines durch vorher gemessene Punkte definerten Kreuzgewölbes zu berechnen, gedenken wir ein mehrstufiges Verfahren einzusetzen. 
+
 Zunächst Triangulieren wir die Messdaten im Raum, um mit möglichst vielseitigen Eingabedaten arbeiten zu können und die Messbedingungen einfach zu halten.
 Damit haben wir bereits eine Approximation der gemessenen Oberfläche, die aber, je nach Anzahl der gemessenen Punkte, nicht unbedingt eine hinreichende Genauigkeit hat.
 Deswegen nutzen wir einen Algorithmus, mitdessen Hilfe wir die Genauigkeit steigern wollen, indem wir die gemessene Fläche an die tatsächliche Fläche (das Kreuzgewölbe) annähern. Dies geschieht durch ersetzen jedes Dreiecks der Triangulation durch jeweils vier kleinere und genauere Dreiecke, die wir anhand einer Funktion bestimmen, welche wir über jeder Kante der Triangulation berechnen.
